@@ -1,0 +1,29 @@
+{
+  "title": "Code and Aggregate Data for: Does Client Diversity Protect the Lightning Network? Evidence from the 2026 Core Lightning Shutdown",
+  "description": "Reproducible analysis code, monthly client census, outage calibration, and resilience simulation results across 857 Lightning gossip snapshots and 132,360 channel closes through block 969,918 (arXiv:2610.20952).",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Kumar, Saurabh",
+      "affiliation": "Bitcoin Data Labs",
+      "orcid": "0009-0004-7944-3492"
+    }
+  ],
+  "keywords": [
+    "Bitcoin",
+    "Lightning Network",
+    "Client Diversity",
+    "Common-Mode Failure",
+    "Network Resilience",
+    "Bitcoin Data Labs"
+  ],
+  "communities": [],
+  "related_identifiers": [
+    {
+      "identifier": "10.48550/arXiv.2610.20952",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}
