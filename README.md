@@ -54,8 +54,15 @@ pip install -r requirements.txt
 
 ### 2. Input data
 The stages read daily snapshots of the public Lightning gossip graph and on-chain channel extracts as Parquet
-files; `src/lnmetrics/incident_metrics.py` documents the expected layout. The underlying gossip and blockchain
-data are public; our daily snapshots are available from the author on request. Point the pipeline at them with
+files; `src/lnmetrics/incident_metrics.py` documents the expected layout.
+- **Daily gossip snapshots (`gossip_daily/{nodes,policies,_quality.parquet}`):** captured daily via `describegraph`
+  from a single LND node (mid-2024 vantage-point change documented in `_quality.parquet` and `CODEBOOK.md`).
+  Published under CC BY 4.0 on [Zenodo](https://doi.org/10.5281/zenodo.24292147) (DOI `10.5281/zenodo.24292147`) and
+  mirrored on [Hugging Face](https://huggingface.co/datasets/BitcoindataLabs/ln-gossip-daily).
+- **On-chain channel extracts (`onchain/`):** derived from public Bitcoin blocks; available from the author on request.
+- **Repository archive:** [Zenodo](https://doi.org/10.5281/zenodo.24643330) (DOI `10.5281/zenodo.24643330`).
+
+Point the pipeline at the Parquet root with
 ```bash
 export LN_PARQUET_DIR=/path/to/parquet        # default: data/parquet
 ```
